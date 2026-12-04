@@ -9,6 +9,7 @@ Trabajan en él la presidencia de AVALNET y el gerente, cada uno con su cuenta d
 - **Es estática.** No hay WordPress, base de datos ni proceso de compilación: se editan directamente los ficheros HTML y se publica con commit y push.
 - **Procede de una copia del antiguo WordPress** (tema Karma, Elementor, plugins Aheto y wp-blog-manager). Las clases CSS, los `data-id` de Elementor y la estructura HTML deben conservarse tal cual; cambiarlas descoloca el diseño.
 - **La cabecera (menú) y el pie de página están copiados en cada HTML**, no en un fichero común. Un cambio en el menú o en el pie hay que aplicarlo en TODOS los `index.html` donde aparezca (unas 60 páginas). Búscalos con grep y comprueba que no queda ninguno sin cambiar.
+- **Páginas de noticias (`blog/<slug>/`) y listado del blog:** al final llevan el bloque «Suscríbete a nuestro boletín», la franja «Miembros de» y el pie completo, igual que la página de Noticias, más un pequeño `<style>` en el `<head>` que los estira a todo el ancho. Al crear una noticia copiando la plantilla se conservan; no los quites.
 - Las imágenes están en `wp-content/uploads/AAAA/MM/`. Las nuevas se guardan en la carpeta del año y mes en curso.
 - Las rutas internas empiezan siempre por `/` (por ejemplo `/contacto/`), nunca por `https://www.avalnet.org/` ni por rutas relativas.
 
